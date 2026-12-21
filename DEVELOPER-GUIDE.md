@@ -2,7 +2,7 @@
 
 ## Release status
 
-The Vercel project is `pietas-teachings` at [pietas-teachings.vercel.app](https://pietas-teachings.vercel.app). The Vercel deployment uses the audited content snapshot. It has no runtime dependency on WordPress. The next owner must complete Sanity authorization, import and live acceptance, connect a private GitHub repository and configure inquiry delivery. The public WordPress site, its accounts and DNS remain unchanged.
+The Vercel project is `pietas-teachings` at [pietas-teachings.vercel.app](https://pietas-teachings.vercel.app). The Vercel deployment uses the audited content snapshot. It has no runtime dependency on WordPress. The public [GitHub repository](https://github.com/neil1528/pietas-teachings) contains the site and its [Claude editing guide](docs/EDIT-WITH-CLAUDE.md). At handover it is independent of Vercel deployments. The next owner can connect Git for automatic deployments, finish Sanity authorization and import, run live acceptance, and configure inquiry delivery. The public WordPress site, its accounts and DNS remain unchanged.
 
 Keep the [source audit](AUDIT.md), [staff guide](ADMIN-GUIDE.md) and [acceptance record](TESTING.md) with the project. Follow the consent and content review checklist before importing. Use separate test and production datasets. A local test using a mock service cannot validate account roles or the production workflow.
 
@@ -16,10 +16,11 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Start with the starter variables as supplied. Visit [localhost](http://localhost:3000). Do not overwrite an existing environment file. When switching Sanity projects or environments, restart Next and rebuild any production bundle. The two public Sanity identifiers are included at build time.
+Use the example settings as supplied for local development. Visit [localhost](http://localhost:3000). Do not overwrite an existing environment file. When switching Sanity projects or environments, restart Next and rebuild any production bundle. The two public Sanity identifiers are included at build time.
 
 | Command | Purpose |
 | --- | --- |
+| `npm run check` | Run lint, type checking, both test suites and a production build in sequence |
 | `npm run typecheck` | Generate route types and check strict TypeScript |
 | `npm run lint` | Check Next, React and TypeScript rules |
 | `npx sanity schema validate` | Validate the local Studio configuration |
@@ -28,7 +29,7 @@ Start with the starter variables as supplied. Visit [localhost](http://localhost
 | `npm run build` then `npm start` | Build and serve a production version |
 | `npx playwright install chromium` then `npm test` | Run against a separately started local snapshot server with mail off. The browser suite writes screenshots to screens/ |
 
-The browser tests assume the supplied snapshot and a running server at port 3000. Override the origin with `BASE_URL` and optionally use an existing browser via `CHROMIUM`. Avoid running the fixture tests against a live ministry deployment.
+The browser tests read the current local snapshot and assume matching content on the server and a running server at port 3000. Override the origin with `BASE_URL` and optionally use an existing browser via `CHROMIUM`. Avoid running the fixture tests against a live ministry deployment.
 
 ## Code map
 
@@ -106,19 +107,20 @@ The API requires valid JSON fields, rejects an unexpected Origin host, checks a 
 
 ## GitHub and Vercel
 
-1. Use a private GitHub repository in the ministry's organization. For an empty destination, create it without a README or initial commit. Grant the Vercel GitHub app access only to that repository. If transferring an existing GitHub repository, use **Settings → General → Transfer ownership**, then confirm administrators, branch rules, app permissions and webhooks in the new organization.
-2. The Git bundle contains the main branch and project history. Clone it as shown below, replacing the organization placeholder with the approved destination. For an existing local checkout, add the authorized origin instead of cloning. Inspect any existing remote before changing it. Never force-push over another repository.
+The existing repository is [neil1528/pietas-teachings](https://github.com/neil1528/pietas-teachings). It is public. For editing and review, see [the owner checklist](docs/OWNER-SETUP.md). To start from a fresh checkout, run the following commands.
 
 ```sh
-git clone PIETAS-handover.bundle pietas-teachings
+git clone https://github.com/neil1528/pietas-teachings.git
 cd pietas-teachings
-git remote set-url origin git@github.com:MINISTRY-ORG/pietas-teachings.git
-git push -u origin main
+npm ci
+npm run check
 ```
 
-3. Confirm the repository contains the lockfile, environment example and both guides. Keep .env.local, .vercel and backup exports out of Git. Require code review for main where the plan allows it. Assign at least two maintainers.
-4. For the current Vercel project, go to **Settings → Git → Connect Git Repository** and select the repository and main branch. If creating a replacement project, import the repository and use the Next.js preset at the repository root. Use Node 24, npm and the default Next build and output. Configure the environment before building. For manual deployment from a trusted checkout, use `npx vercel link`, select the existing ministry team and project, verify the link, then run `npx vercel deploy --prod` after approval.
-5. For transfer to another Vercel team, add the receiving owners, use the project transfer control under **Settings → General**, and verify the target team, billing eligibility, resources, integrations, domains, Git access and environment scopes. Recreate any non-transferred secrets from the ministry vault. Verify a preview build, production logs, HTTPS, canonical URLs, social image, Studio origin, webhook and mail settings. Do not duplicate a production domain across projects.
+1. **Repository ownership.** To move ownership to the ministry, use **Settings → General → Transfer ownership** with the approved destination. Verify invitations, visibility, branch rules, app permissions, hyperlinks, Git remotes and webhooks after transfer. Store backups outside Git. For a private repository, invite the ministry editor before relying on the shared link. Previously public files may still exist in forks or downloads.
+2. **Manual deployment.** In a trusted checkout of the approved version, run `npx vercel link` and select the existing ministry team and **pietas-teachings** project. Verify the link, then run `npx vercel deploy` for a preview. Review the preview and environment. After approval, run `npx vercel deploy --prod` on the same reviewed revision and check the production URL.
+3. **Optional automatic deployment.** In the existing Vercel project use **Settings → Git → Connect Git Repository**. Grant the Vercel app access to this repository, select it and verify the production branch is main. Review Vercel's permissions for fork previews before enabling them. Protect production secrets and require code review where supported. A merge into main may now publish immediately. Update the status in README.md, CLAUDE.md and the editing guides once connected.
+4. **Recreating the project if needed.** Use the Next.js preset at the repository root, npm and the default Next build and output. The local checks use Node 24. Confirm the runtime supported by your Vercel project and verify dependency compatibility before changing it. Configure environment scopes before building. Avoid attaching the same production domain to multiple projects.
+5. **Hosting transfer.** Add the receiving owners and use the project transfer control under **Settings → General**. Verify the team, billing eligibility, resources, integrations, Git access, domains and environment scopes. Recreate any missing secrets from the ministry vault. Verify the preview build, production logs, HTTPS, canonical URLs, social image, Studio origin, webhook and mail settings.
 
 ## Ownership and domain checklist
 

@@ -2,6 +2,7 @@ import { chromium } from 'playwright'
 import { AxeBuilder } from '@axe-core/playwright'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
+const seed = JSON.parse(fs.readFileSync(new URL('../content/migration.json', import.meta.url), 'utf8'))
 const base = process.env.BASE_URL || 'http://localhost:3000'
 const browser = await chromium.launch({
   ...(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}),
@@ -120,42 +121,68 @@ try {
     assert(paths.includes(response.headers().location))
   }
   await page.goto('/')
-  await page.getByRole('button', { name: 'Next slide' }).click()
-  await page.getByText('Read Reflections').waitFor()
-  await page.getByRole('button', { name: 'Previous slide' }).click()
-  await page.locator('.drop').first().focus()
-  await page.keyboard.press('Enter')
-  await page.keyboard.press('Tab')
-  assert.equal(await page.evaluate(() => document.activeElement.textContent), 'Our History')
-  await page.keyboard.press('Escape')
-  assert.equal(await page.locator('.drop').first().getAttribute('aria-expanded'), 'false')
+  if (seed.home.slides.length > 1) {
+    await page.getByRole('button', { name: 'Next slide' }).click()
+    await page.locator('h1').filter({ hasText: seed.home.slides[1].first }).waitFor()
+    await page.getByRole('button', { name: 'Previous slide' }).click()
+  }
+  const menu = seed.settings.navigation.find((n) => n.items?.length)
+  if (menu) {
+    await page.locator('.drop').first().focus()
+    await page.keyboard.press('Enter')
+    await page.keyboard.press('Tab')
+    assert.equal(await page.evaluate(() => document.activeElement.textContent), menu.items[0].label)
+    await page.keyboard.press('Escape')
+    assert.equal(await page.locator('.drop').first().getAttribute('aria-expanded'), 'false')
+  }
   await page.setViewportSize({ width: 375, height: 830 })
   await page.locator('#hamburger').click()
-  await page.getByRole('button', { name: 'Teachings' }).click()
-  await page.locator('nav').getByText('Teaching Library').click()
-  await page.waitForURL('**/teachings')
-  await page.getByRole('searchbox').fill('seven steps')
-  await page.getByText('1 resource', { exact: true }).waitFor()
-  await page.getByLabel('Format').selectOption('PDF')
-  await page.getByText('0 resources').waitFor()
-  await page.getByText('Clear filters').click()
-  await page.getByLabel('Category').selectOption('Foundations')
-  assert.equal(await page.locator('.resource').count(), 4)
-  await page.goto('/outreach')
-  await page.locator('.countries').getByText('Finland').click()
-  await page.locator('.profile h3').getByText('Finland').waitFor()
-  for (const pin of await page.locator('.world button').all()) {
-    await pin.click()
-    assert.equal(await pin.getAttribute('aria-pressed'), 'true')
+  assert(await page.locator('#nav').isVisible())
+  const teachingMenu = seed.settings.navigation.find((n) =>
+    n.items?.some((i) => i.path === '/teachings'),
+  )
+  if (teachingMenu) await page.getByRole('button', { name: teachingMenu.label, exact: true }).click()
+  const libraryLink = page.locator('nav a[href="/teachings"]').first()
+  if (await libraryLink.isVisible()) {
+    await libraryLink.click()
+    await page.waitForURL('**/teachings')
+  } else await page.goto('/teachings')
+  const first = seed.teachings[0]
+  const resources = page.locator('.resource')
+  if (first) {
+    await page.getByRole('searchbox').fill(first.title)
+    await resources.getByRole('heading', { name: first.title, exact: true }).first().waitFor()
+    await page.getByLabel('Format').selectOption(first.format)
+    assert((await resources.count()) > 0)
+    await page.getByRole('searchbox').fill('no-results-expected-in-this-check-1539')
+    await page.getByText('0 resources').waitFor()
+    await page.getByText('Clear filters').click()
+    assert.equal(await resources.count(), seed.teachings.length)
+    await page.getByLabel('Category').selectOption(first.category)
+    assert.equal(
+      await resources.count(),
+      seed.teachings.filter((t) => t.category === first.category).length,
+    )
   }
-  await page.locator('.world button[title="India"]').click()
-  await page.locator('.profile h3').getByText('India').waitFor()
+  await page.goto('/outreach')
+  if (seed.locations.length) {
+    const country = seed.locations.at(-1).name
+    await page.locator('.countries button').last().click()
+    assert.equal(await page.locator('.profile h3').innerText(), country)
+    const pins = await page.locator('.world button').all()
+    assert.equal(pins.length, seed.locations.length)
+    for (const pin of pins) {
+      await pin.click()
+      assert.equal(await pin.getAttribute('aria-pressed'), 'true')
+      assert.equal(await page.locator('.profile h3').innerText(), await pin.getAttribute('title'))
+    }
+  }
   await page.goto('/contact')
   assert(await page.getByRole('button', { name: 'Send inquiry' }).isDisabled())
   assert.equal((await context.request.post('/api/inquiry', { data: {} })).status(), 503)
   await page.goto('/reflections')
   await page.emulateMedia({ media: 'print' })
-  assert.equal(await page.locator('.questions li').count(), 7)
+  assert.equal(await page.locator('.questions li').count(), seed.reflections.questions.length)
   assert(!(await page.locator('header').isVisible()))
   console.log('Interactions passed.', [...failures])
   assert.equal(failures.size, 0)

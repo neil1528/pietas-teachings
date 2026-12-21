@@ -14,7 +14,7 @@
 | Inquiry API | Mocked provider tests covered configuration, origin, honeypot, field validation, provider failure, acceptance with ID and attempt limits. No mail was sent |
 | Live Vercel | Verified all 23 public sitemap pages with canonical and preview metadata, optimized hero response, robots, three legacy redirects, Studio setup state, disabled inquiry controls and disabled webhook endpoint |
 
-Run the versioned checks in [README.md](README.md). The earlier local homepage Lighthouse sample before the CMS migration scored 100 across the four standard categories. Repeat on the final connected production deployment. Device, network and cache conditions can change scores. Automated checks alone cannot establish accessibility conformance. Physical devices, Safari, Firefox, assistive technology, YouTube playback, live delivery and provider permissions still require review.
+Run `npm run check`, then follow the [browser test instructions](DEVELOPER-GUIDE.md#local-development). The content tests compare the current snapshot with the complete simulated import and check local destinations, file paths, event date order and resource links. The earlier local homepage Lighthouse sample before the CMS migration scored 100 across the four standard categories. Repeat on the final connected production deployment. Device, network and cache conditions can change scores. Automated checks alone cannot establish accessibility conformance. Physical devices, Safari, Firefox, assistive technology, YouTube playback, live delivery and provider permissions still require review.
 
 ## Live staff exercise
 

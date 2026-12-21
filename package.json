@@ -1,7 +1,7 @@
 {
   "name": "pietas",
   "version": "1.0.0",
-  "description": "",
+  "description": "PIETAS Teachings ministry website and Sanity Studio",
   "scripts": {
     "test": "node scripts/test.mjs",
     "dev": "next dev",
@@ -11,7 +11,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test:mail": "node --conditions=react-server --import tsx --test scripts/inquiry.test.ts",
     "migrate": "node --import tsx scripts/migrate.ts",
-    "test:cms": "node --import tsx --test scripts/content.test.ts"
+    "test:cms": "node --import tsx --test scripts/content.test.ts",
+    "check": "npm run lint && npm run typecheck && npm run test:cms && npm run test:mail && npm run build"
   },
   "license": "UNLICENSED",
   "dependencies": {

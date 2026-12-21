@@ -9,3 +9,11 @@ screens
 scripts
 *.md
 docs
+
+.github
+.claude*
+.mcp.json
+*.bundle
+*.tar.gz
+*.pem
+*.key

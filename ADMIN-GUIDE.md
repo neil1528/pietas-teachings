@@ -1,5 +1,7 @@
 # PIETAS Teachings | Staff guide
 
+> **Editing with Claude today?** Use [Edit with Claude](docs/EDIT-WITH-CLAUDE.md). This guide covers Sanity Studio once the owner connects it and invites you.
+
 ## 1. Sign in to edit the website
 
 Open [PIETAS Studio](https://pietas-teachings.vercel.app/studio). After a domain change, use the ministry's new address followed by **/studio**. Bookmark both Studio and the [public website](https://pietas-teachings.vercel.app).

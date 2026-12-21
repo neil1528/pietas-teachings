@@ -7,3 +7,15 @@ next-env.d.ts
 screens
 *.zip
 .vercel
+
+# Local assistant preferences, credentials and backups
+.claude/
+.claude.json
+CLAUDE.local.md
+.mcp.json
+*.pem
+*.key
+*.bundle
+*.tar.gz
+*.log
+.DS_Store
