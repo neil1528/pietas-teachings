@@ -1,0 +1,1011 @@
+{
+  "events": [
+    {
+      "slug": "exceed-2026",
+      "title": "PIETAS Exceed Seminar 2026",
+      "summary": "Explore the seminar video shared by PIETAS and discover how the Exceed Seminar brings practical biblical teaching to everyday ministry.",
+      "start": "",
+      "end": "",
+      "place": "",
+      "video": "https://www.youtube.com/watch?v=LCUDjHWZInM",
+      "featured": true,
+      "registration": "",
+      "documents": [],
+      "gallery": [],
+      "order": 0
+    },
+    {
+      "slug": "palawan-2025",
+      "title": "PIETAS Exceed Seminar in Palawan",
+      "summary": "Pastors and church workers reflected on biblical immersion, pastoral leadership and the balance between ministry and personal growth.",
+      "start": "2025-06-11",
+      "end": "2025-06-12",
+      "place": "Palawan, Philippines",
+      "video": "",
+      "featured": false,
+      "registration": "",
+      "documents": [],
+      "gallery": [],
+      "order": 1
+    }
+  ],
+  "locations": [
+    {
+      "name": "Philippines",
+      "region": "Asia",
+      "latitude": 12,
+      "longitude": 122,
+      "summary": "The PIETAS Exceed Seminar in Palawan brought pastors and church workers together on June 11–12, 2025.",
+      "event": "palawan-2025",
+      "gallery": [],
+      "order": 0
+    },
+    {
+      "name": "India",
+      "region": "Asia",
+      "latitude": 21,
+      "longitude": 79,
+      "summary": "PIETAS lists India among its foreign outreaches. Local activity details have not been published.",
+      "event": "",
+      "gallery": [],
+      "order": 1
+    },
+    {
+      "name": "Indo-China",
+      "region": "Asia",
+      "latitude": 16,
+      "longitude": 105,
+      "summary": "PIETAS identifies Indo-China as an outreach region. Individual countries are not specified.",
+      "event": "",
+      "gallery": [],
+      "order": 2
+    },
+    {
+      "name": "Belgium",
+      "region": "Europe",
+      "latitude": 50.6,
+      "longitude": 4.5,
+      "summary": "PIETAS lists Belgium among its foreign outreaches. Local activity details have not been published.",
+      "event": "",
+      "gallery": [],
+      "order": 3
+    },
+    {
+      "name": "Finland",
+      "region": "Europe",
+      "latitude": 64,
+      "longitude": 26,
+      "summary": "PIETAS lists Finland among its foreign outreaches. Local activity details have not been published.",
+      "event": "",
+      "gallery": [],
+      "order": 4
+    },
+    {
+      "name": "United Kingdom",
+      "region": "Europe",
+      "latitude": 54,
+      "longitude": -3,
+      "summary": "PIETAS lists the United Kingdom among its foreign outreaches. Local activity details have not been published.",
+      "event": "",
+      "gallery": [],
+      "order": 5
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Elder Julio M Conception Jr.",
+      "role": "Christian Alliance Fellowship Community Center",
+      "quote": "I would recommend that this seminar should be widely disseminated considering its impact with the personal development and ministry of Pastors. The material alone can be use in discipleship and nurture of Pastors. This “EXCEED SEMINAR” may initiate a “MOVEMENT” to equip the Church.",
+      "event": "palawan-2025",
+      "featured": false,
+      "excerpt": "",
+      "order": 0
+    },
+    {
+      "name": "Anonymous",
+      "role": "",
+      "quote": "The most important part of the PIETAS material for me was “How to balance life as a worker of God”. It is important that we grow in all areas of our lives. Often, we focus only on our spiritual growth and neglect other aspects of our lives.",
+      "event": "palawan-2025",
+      "featured": false,
+      "excerpt": "",
+      "order": 1
+    },
+    {
+      "name": "Pastor Franklin Pua",
+      "role": "One New Man Ekklessia Market Place Ministry",
+      "quote": "The seminar augmented my knowledge and understanding on the necessity of reading and studying the Bible. The Dimension of Pastoral Leadership gives me more clarity of the priority I would be doing in fulfilling my calling to Shepherd Gd’s Flock.",
+      "event": "palawan-2025",
+      "featured": false,
+      "excerpt": "",
+      "order": 2
+    },
+    {
+      "name": "Pastor Antonio M Sandrino Jr.",
+      "role": "Light Bearer Presbyterian Church",
+      "quote": "To grow, I need to re-evaluate my priorities. This seminar helped me reflect on myself and my service to God. It also brought me new perspective and motivation in doing God’s ministry. Furthermore, it challenged me to think deeply moving forward.",
+      "event": "palawan-2025",
+      "featured": false,
+      "excerpt": "",
+      "order": 3
+    },
+    {
+      "name": "Lyka",
+      "role": "Tarlac First Baptist Church",
+      "quote": "The seminar re-ignited by desire to lead people closer to God. The facilitators, struck a good balance between theory and practical application. I gained a lot of insight from the Biblical Immersion topic. I think the only downside is the time constraint. Four days would be ideal instead of two.",
+      "event": "palawan-2025",
+      "featured": false,
+      "excerpt": "",
+      "order": 4
+    },
+    {
+      "name": "Lorie",
+      "role": "Tarlac Church Planting – CAMACOP",
+      "quote": "PIETAS EXCEED SEMINAR ignited the desire in my heart to immerse myself in God’s Word. I can’t single out just one material that is helpful to me, because for me, the lessons felt like a chain or a rope where each part is connected, binding and guiding me toward the common goal mandated in Matthew 28:18-20. The facilitators gave meaningful illustrations, shared life experiences, and provided detailed discussions, all of which helped me understand the importance of immersing myself in the Word of God. There should be a designated person or mentor not just for the duration of the seminar to help build a community where ministers of God can be edified and help one another.",
+      "event": "palawan-2025",
+      "featured": false,
+      "excerpt": "",
+      "order": 5
+    },
+    {
+      "name": "Pastor Jhun Caranzo",
+      "role": "CAFCC – Palawan",
+      "quote": "One question I have is how a seminar this excellent is offered without any fees. It’s truly a big help to us pastors especially as we deal not only with people but with the responsibility of studying and teaching His Word. We really need this kind of support in ministry.",
+      "event": "palawan-2025",
+      "featured": true,
+      "excerpt": "It’s truly a big help to us pastors especially as we deal not only with people but with the responsibility of studying and teaching His Word. We really need this kind of support in ministry.",
+      "order": 6
+    }
+  ],
+  "teachings": [
+    {
+      "slug": "biblical-basis",
+      "title": "The Biblical Basis of PIETAS",
+      "category": "Scripture",
+      "summary": "What does it mean to live abundantly? A study of John 10, Ephesians 3 and the parable of the rich fool.",
+      "originals": [
+        20,
+        21,
+        22
+      ],
+      "featured": true,
+      "format": "Article",
+      "url": "",
+      "order": 0,
+      "paragraphs": [
+        {
+          "style": "heading",
+          "text": "John 10:10 · Life in abundance"
+        },
+        {
+          "style": "paragraph",
+          "text": "“The thief comes only to steal and kill and destroy. I came that they may have life and have it abundantly.” (ESV)"
+        },
+        {
+          "style": "paragraph",
+          "text": "Life (zoe) exists in both the physical and spiritual realms. Eternal life is found in Jesus (1 John 5:11–13 and Acts 4:13). Humility, generosity, contentment, fulfillment and service characterize this life (Matthew 5:3–11)."
+        },
+        {
+          "style": "paragraph",
+          "text": "Abundant (perissos) means overflowing, beyond what is anticipated. This life gives us the capacity to exceed expectations."
+        },
+        {
+          "style": "heading",
+          "text": "Ephesians 3:20 · Beyond what we ask"
+        },
+        {
+          "style": "paragraph",
+          "text": "“Now unto him that is able to do exceeding abundantly above all that we ask or think, according to the power that worketh in us.” (KJV)"
+        },
+        {
+          "style": "paragraph",
+          "text": "PIETAS draws attention to hyperekperissou, “exceeding abundantly.” Our ability to exceed expectations in Christ rests in God’s power, serves His purpose and depends on our surrender to the Holy Spirit."
+        },
+        {
+          "style": "heading",
+          "text": "Luke 12:13–21 · The parable of the rich fool"
+        },
+        {
+          "style": "paragraph",
+          "text": "Twelve principles for putting material possessions in perspective"
+        },
+        {
+          "style": "step",
+          "text": "Life is found in the Lord Jesus, not in possessions."
+        },
+        {
+          "style": "step",
+          "text": "Possessions exist for life, not the other way around."
+        },
+        {
+          "style": "step",
+          "text": "Contentment shapes the quality of life."
+        },
+        {
+          "style": "step",
+          "text": "Material abundance can make living easier without making it better."
+        },
+        {
+          "style": "step",
+          "text": "Accumulating possessions does not bring fulfillment."
+        },
+        {
+          "style": "step",
+          "text": "The pursuit of possessions reveals our fallen nature."
+        },
+        {
+          "style": "step",
+          "text": "Injustice multiplies when possessions become an obsession."
+        },
+        {
+          "style": "step",
+          "text": "God designed material possessions to be shared."
+        },
+        {
+          "style": "step",
+          "text": "Abundance cannot protect or extend life."
+        },
+        {
+          "style": "step",
+          "text": "Greed drives both hoarding and the pursuit of possessions."
+        },
+        {
+          "style": "step",
+          "text": "Without abundant generosity, abundance becomes a liability."
+        },
+        {
+          "style": "step",
+          "text": "Unshared possessions hurt the owner in the end."
+        }
+      ]
+    },
+    {
+      "slug": "preparation",
+      "title": "Seven Steps of Ministry Preparation",
+      "category": "Pastoral leadership",
+      "summary": "Follow the path from God’s call to a life of service, from salvation to completion.",
+      "originals": [
+        23
+      ],
+      "featured": true,
+      "format": "Article",
+      "url": "",
+      "order": 1,
+      "paragraphs": [
+        {
+          "style": "step",
+          "text": "Calling of God — Salvation"
+        },
+        {
+          "style": "step",
+          "text": "Consecration of the Holy Spirit — Sanctification"
+        },
+        {
+          "style": "step",
+          "text": "Community life growth (CARENET) — Expansion"
+        },
+        {
+          "style": "step",
+          "text": "Consolidation of the vision — Maturation"
+        },
+        {
+          "style": "step",
+          "text": "Calculated equipping — Preparation"
+        },
+        {
+          "style": "step",
+          "text": "Commissioning for deployment — Expedition"
+        },
+        {
+          "style": "step",
+          "text": "Celebration of God’s victory — Completion"
+        }
+      ]
+    },
+    {
+      "slug": "questions",
+      "title": "Basic Questions for Reflection",
+      "category": "Spiritual growth",
+      "summary": "Take time to consider where you are, where you’re going and how to begin.",
+      "originals": [
+        10
+      ],
+      "featured": true,
+      "format": "Reflection",
+      "url": "",
+      "order": 2,
+      "paragraphs": []
+    },
+    {
+      "slug": "focus",
+      "title": "Ministry Focus",
+      "category": "Pastoral leadership",
+      "summary": "The Exceed Conference, Exceed Seminar and School of Value.",
+      "originals": [
+        24
+      ],
+      "featured": false,
+      "format": "Article",
+      "url": "",
+      "order": 3,
+      "paragraphs": [
+        {
+          "style": "heading",
+          "text": "Exceed Conference"
+        },
+        {
+          "style": "paragraph",
+          "text": "Three days of intensive equipping with practical principles from the Bible. Designed for pastors, young people, young professionals and businesspeople."
+        },
+        {
+          "style": "heading",
+          "text": "Exceed Seminar"
+        },
+        {
+          "style": "paragraph",
+          "text": "One day of intensive equipping with practical principles from the Bible."
+        },
+        {
+          "style": "heading",
+          "text": "PIETAS School of Value"
+        },
+        {
+          "style": "paragraph",
+          "text": "A long-term ministry focus."
+        }
+      ]
+    },
+    {
+      "slug": "meaning",
+      "title": "What Does PIETAS Mean?",
+      "category": "Foundations",
+      "summary": "Duty, devotion and loyalty as a way of life.",
+      "originals": [
+        13
+      ],
+      "featured": false,
+      "format": "Article",
+      "url": "",
+      "order": 4,
+      "paragraphs": [
+        {
+          "style": "paragraph",
+          "text": "PIETAS is a Latin word from which we get the English word piety. It means duty, devotion and loyalty toward desirable results."
+        },
+        {
+          "style": "heading",
+          "text": "As a tool"
+        },
+        {
+          "style": "paragraph",
+          "text": "Personal Intensive Enrichment Training And Seminar."
+        },
+        {
+          "style": "heading",
+          "text": "As a mission"
+        },
+        {
+          "style": "paragraph",
+          "text": "Passion for Jesus. His person, principles, purpose and people."
+        },
+        {
+          "style": "heading",
+          "text": "As a lifestyle"
+        },
+        {
+          "style": "paragraph",
+          "text": "“The Lifestyle of Exceeding Expectations through the Pursuit of Excellence to Honor Christ JESUS”"
+        }
+      ]
+    },
+    {
+      "slug": "birth",
+      "title": "Birth and Confirmation",
+      "category": "Foundations",
+      "summary": "The signs that accompanied the founding of the ministry and its first missions trip.",
+      "originals": [
+        14,
+        15,
+        17,
+        18
+      ],
+      "featured": false,
+      "format": "Article",
+      "url": "",
+      "order": 5,
+      "paragraphs": [
+        {
+          "style": "paragraph",
+          "text": "The ministry’s teaching account dates its beginning to January 2023 through the work of the Holy Spirit. During a journey in April, the team saw three signs of confirmation."
+        },
+        {
+          "style": "step",
+          "text": "A rainbow in Istanbul, Turkey, on April 18 (Genesis 9:12–16)."
+        },
+        {
+          "style": "step",
+          "text": "Sunrise in Israel on April 19 (Joshua 10:12–13)."
+        },
+        {
+          "style": "step",
+          "text": "A cross overhead in Petra, Jordan, on April 27 (Malachi 4 and 1 Corinthians 2)."
+        },
+        {
+          "style": "paragraph",
+          "text": "The teaching team set out on its inaugural missions trip from September 20 to October 18, 2023."
+        }
+      ]
+    },
+    {
+      "slug": "mandate",
+      "title": "The Ministry Mandate",
+      "category": "Foundations",
+      "summary": "A purpose for every generation.",
+      "originals": [
+        19
+      ],
+      "featured": false,
+      "format": "Article",
+      "url": "",
+      "order": 6,
+      "paragraphs": [
+        {
+          "style": "paragraph",
+          "text": "“To Equip Generations to Exceed Expectations through the Pursuit of Excellence to Honor Christ Jesus”"
+        }
+      ]
+    },
+    {
+      "slug": "curriculum",
+      "title": "PIETAS Ministry Curriculum",
+      "category": "Pastoral leadership",
+      "summary": "Twenty areas of study, from biblical immersion to the practice of prayer.",
+      "originals": [
+        25,
+        26,
+        27
+      ],
+      "featured": false,
+      "format": "Article",
+      "url": "",
+      "order": 7,
+      "paragraphs": [
+        {
+          "style": "step",
+          "text": "Biblical immersion — Exploring the timeless holistic relevance of the Bible"
+        },
+        {
+          "style": "step",
+          "text": "The five invitations of Jesus — Exploring the practical applications of Jesus’ invitations"
+        },
+        {
+          "style": "step",
+          "text": "Discovering the God of the Bible — Knowing who God is according to His Word"
+        },
+        {
+          "style": "step",
+          "text": "Intentional servant leadership — Leadership in the footsteps of Jesus"
+        },
+        {
+          "style": "step",
+          "text": "Biblical answers to the five crucial questions of life — Finding life’s purpose"
+        },
+        {
+          "style": "step",
+          "text": "Life from a biblical perspective — Discovering biblical principles in maximizing life’s potential"
+        },
+        {
+          "style": "step",
+          "text": "Cutting edge of success — Principles that give you a cutting edge advantage in the workplace and marketplace"
+        },
+        {
+          "style": "step",
+          "text": "Biblical perspective of work — Looking at work from God’s point of view in the Scriptures"
+        },
+        {
+          "style": "step",
+          "text": "Biblical financial management — Financial guidelines on how to best prepare for the second coming of Jesus"
+        },
+        {
+          "style": "step",
+          "text": "Kingdom economics — Exploring economics from the Kingdom of God perspective"
+        },
+        {
+          "style": "step",
+          "text": "Wealth from a biblical perspective — Extracting biblical principles of wealth building"
+        },
+        {
+          "style": "step",
+          "text": "Three dimensions of pastoral leadership in the ministry — The basics of effective pastoral leadership"
+        },
+        {
+          "style": "step",
+          "text": "The indispensable value of the pastor’s wife partnership in the ministry"
+        },
+        {
+          "style": "step",
+          "text": "Building a visionary church — Staying true and focused even in challenging times"
+        },
+        {
+          "style": "step",
+          "text": "Building a sustainable church through the CARENET ministry — Indispensable value of small groups in the church"
+        },
+        {
+          "style": "step",
+          "text": "Radical mindset transformation — The key to knowing the perfect will of God"
+        },
+        {
+          "style": "step",
+          "text": "Growing in salvation — The journey towards a better understanding of salvation"
+        },
+        {
+          "style": "step",
+          "text": "The seven universal laws — The laws that govern everyone regardless of race, religion, culture and temperament"
+        },
+        {
+          "style": "step",
+          "text": "Growing in Christ — In-depth journey towards Christlikeness"
+        },
+        {
+          "style": "step",
+          "text": "Prayer — Developing prayer as a way of life"
+        }
+      ]
+    },
+    {
+      "slug": "welcome",
+      "title": "Welcome to PIETAS Teachings!",
+      "category": "Foundations",
+      "summary": "An introduction to the purpose of PIETAS Teachings.",
+      "originals": [],
+      "featured": false,
+      "format": "Article",
+      "url": "",
+      "order": 8,
+      "paragraphs": [
+        {
+          "style": "paragraph",
+          "text": "Pietas Teachings is all about equipping Generations to Exceed Expectations through the Pursuit of Excellence to honor Christ Jesus!"
+        }
+      ]
+    },
+    {
+      "slug": "exceed",
+      "title": "PIETAS Exceed Seminar 2026",
+      "category": "Seminars",
+      "summary": "Watch the seminar video shared by PIETAS on YouTube.",
+      "originals": [],
+      "featured": false,
+      "format": "Video",
+      "url": "https://www.youtube.com/watch?v=LCUDjHWZInM",
+      "order": 9,
+      "paragraphs": []
+    }
+  ],
+  "home": {
+    "slides": [
+      {
+        "first": "Equipping Generations.",
+        "second": "Honoring Christ.",
+        "intro": "Empowering pastors, strengthening churches, and inspiring the next generation to pursue excellence through faith.",
+        "photo": {
+          "src": "/photos/worship.webp",
+          "alt": "A pastor raises his hand before a congregation in an open-air church",
+          "credit": "AI illustration"
+        },
+        "button": {
+          "label": "Explore Our Mission",
+          "path": "/mission"
+        }
+      },
+      {
+        "first": "Rooted in Scripture.",
+        "second": "Growing in Faith.",
+        "intro": "Take a quiet moment to reflect on where you are today and where God may be leading you.",
+        "photo": {
+          "src": "/photos/bible.webp",
+          "alt": "An open Bible beneath the trees",
+          "credit": "AI illustration"
+        },
+        "button": {
+          "label": "Read Reflections",
+          "path": "/reflections"
+        }
+      },
+      {
+        "first": "Serving Pastors.",
+        "second": "Strengthening Churches.",
+        "intro": "PIETAS walks alongside pastors of small and struggling churches. Through biblical teaching, seminars and personal encouragement, we equip the next generation to pursue excellence and honor Christ Jesus.",
+        "photo": {
+          "src": "/photos/study.webp",
+          "alt": "Three adults studying the Bible together",
+          "credit": "AI illustration"
+        },
+        "button": {
+          "label": "Discover Our Story",
+          "path": "/about"
+        }
+      }
+    ],
+    "secondary": {
+      "label": "Explore Teachings",
+      "path": "/teachings"
+    },
+    "sections": [
+      {
+        "kind": "mission",
+        "title": "Strengthening pastors.",
+        "description": "",
+        "enabled": true,
+        "button": {
+          "label": "More about our mission",
+          "path": "/mission"
+        },
+        "accent": "Equipping generations.",
+        "label": "Our Mission"
+      },
+      {
+        "kind": "focus",
+        "title": "Ministry Focus",
+        "description": "",
+        "enabled": true,
+        "items": [
+          {
+            "title": "Pastoral Enrichment",
+            "description": "Practical training for pastors who guide small congregations.",
+            "path": "/teachings/focus"
+          },
+          {
+            "title": "Teaching and Spiritual Development",
+            "description": "Biblical studies and questions to guide personal reflection.",
+            "path": "/teachings"
+          },
+          {
+            "title": "International Outreach",
+            "description": "Discover the countries and regions on the ministry’s outreach map.",
+            "path": "/outreach"
+          }
+        ]
+      },
+      {
+        "kind": "story",
+        "title": "It began with",
+        "description": "For seventy Saturday mornings, we prayed for God to move in and through the Church. The lessons we learned along the way became the foundation of PIETAS Teachings.",
+        "enabled": true,
+        "button": {
+          "label": "Read our history",
+          "path": "/about"
+        },
+        "photo": {
+          "src": "/photos/sunrise.webp",
+          "alt": "Sunrise in Israel",
+          "credit": "Israel · April 19, 2023"
+        },
+        "accent": "a prayer walk.",
+        "label": "Our Story"
+      },
+      {
+        "kind": "teachings",
+        "title": "Featured Teachings",
+        "description": "",
+        "enabled": true,
+        "button": {
+          "label": "Teaching Library",
+          "path": "/teachings"
+        }
+      },
+      {
+        "kind": "event",
+        "title": "Events & Seminars",
+        "description": "",
+        "enabled": true,
+        "detailLabel": "Event details"
+      },
+      {
+        "kind": "outreach",
+        "title": "Global Outreach",
+        "description": "",
+        "enabled": true,
+        "button": {
+          "label": "Explore outreach",
+          "path": "/outreach"
+        }
+      },
+      {
+        "kind": "testimony",
+        "title": "Testimonials",
+        "description": "",
+        "enabled": true,
+        "button": {
+          "label": "Read testimonials",
+          "path": "/testimonials"
+        }
+      },
+      {
+        "kind": "reflection",
+        "title": "A moment for reflection",
+        "description": "",
+        "enabled": true,
+        "button": {
+          "label": "Explore reflection questions",
+          "path": "/reflections"
+        },
+        "photo": {
+          "src": "/photos/bible.webp",
+          "alt": "An open Bible beneath the trees",
+          "credit": "AI illustration"
+        }
+      },
+      {
+        "kind": "cta",
+        "title": "Connect with PIETAS",
+        "description": "",
+        "enabled": true,
+        "button": {
+          "label": "Get Involved",
+          "path": "/get-involved"
+        }
+      }
+    ],
+    "seoTitle": "Equipping Generations. Honoring Christ.",
+    "seoDescription": "Explore PIETAS Teachings, a Christian ministry supporting pastors of small and struggling churches through biblical teaching, seminars and international outreach."
+  },
+  "about": {
+    "values": [
+      "Duty",
+      "Devotion",
+      "Loyalty"
+    ],
+    "mission": "PIETAS walks alongside pastors of small and struggling churches. Through biblical teaching, seminars and personal encouragement, we equip the next generation to pursue excellence and honor Christ Jesus.",
+    "image": {
+      "src": "/photos/study.webp",
+      "alt": "Three adults studying the Bible together",
+      "credit": "AI illustration"
+    },
+    "missionBody": [
+      "These three words express the meaning of the Latin word pietas. They shape how we serve pastors, teach Scripture and prepare the next generation for ministry.",
+      "Our Exceed conferences and seminars bring practical principles from the Bible to pastors, young people and working professionals."
+    ],
+    "timeline": [
+      {
+        "date": "August 2011 – December 2012",
+        "title": "Seventy weeks of prayer",
+        "description": "Saturday morning prayer walks and lessons from Scripture laid the groundwork for the PIETAS curriculum."
+      },
+      {
+        "date": "2022",
+        "title": "A year of preparation",
+        "description": "A call to pray and fast each weekend preceded the plans for a conference for pastors."
+      },
+      {
+        "date": "Early 2023",
+        "title": "A new purpose for a gift",
+        "description": "A gift originally offered for travel was redirected, with the donor’s blessing, toward training pastors. PIETAS began to take shape."
+      },
+      {
+        "date": "April 2023",
+        "title": "Three signs along the way",
+        "description": "The ministry recounts a rainbow over Istanbul, a sunrise in Israel and a cross in the sky over Petra as signs of confirmation."
+      },
+      {
+        "date": "September – October 2023",
+        "title": "The first conference",
+        "description": "The ministry held its first conference in September. The teaching team’s inaugural missions trip ran from September 20 to October 18."
+      }
+    ],
+    "timelineTitle": "A ministry takes shape",
+    "historyTitle": "PIETAS Holistic Ministry History",
+    "history": [
+      "The groundwork for PIETAS Ministry started ten years ago when the Lord put a burden in our hearts to do a 70 weeks prayer walk every Saturday morning from August 2011 to December 2012 to pray for God’s move in the Church and through the Church. In the course of that seventy weeks and years after that, there were many lessons God taught us through His written word that became foundational to the PIETAS Ministry. These lessons are now the PIETAS Ministry Curriculum.",
+      "In December 2021, The Lord burdened me to pray and fast a couple of days each weekend for the whole year of 2022. After obeying, God opened the door for me and my wife to travel to Israel and Jordan on April 2023. When I shared the trip to the Church, a generous businesswoman gave us her credit card to pay for the trip in full. We waited for the Lord’s guidance whether to accept the offer or not. A month later about late January of 2023, we felt the conviction to decline it. So, I called her to let her know that we are respectfully turning down the offer. She asked why and my answer was, “when God says no He offers no explanation”. She said, the money was already out from her budget. I was tempted to change my mind. But I learned that one of the safest thing to do in life is to stay within your conviction. Then she asked me what to do with the money. First, I said I don’t know. Minutes later, a thought of Pastor’s Conference crossed my mind. So, I asked her would you like the money to be used for missions to train pastors of small and struggling churches? She quickly said yes and I could sense the excitement in her voice. Immediately after that conversation, my spirit went to a prayer mode and my mind entered the “Think Bootcamp” and a month later in February of 2023 Pietas Ministry is born.",
+      "The months that followed, the Lord lead me to make necessary connections with the right people to make arrangements for our first conference for Pastors of small Churches. A team was formed and prepare them for this first conference that took place on September 2023.",
+      "In our holy land journey, God gave us three signs through our holy land trip to confirm to us that Pietas Ministry is His ministry and we are just His instruments. These three signs are; a rainbow while our plane was descending on Istanbul Turkey, a sun up in the sky at the valley of ancient Aijalon Israel, and a cross captured by my camera in Petra Jordan. The mandate given to this ministry is very specific. To Enrich Pastors of Small and Struggling Churches, and to Equip the Next Generations to Exceed Expectations through the Pursuit of Excellence to Honor Christ Jesus.”"
+    ],
+    "photos": [
+      {
+        "src": "/photos/rainbow.webp",
+        "alt": "A rainbow seen from the aircraft above Istanbul",
+        "credit": "Turkey · April 18, 2023"
+      },
+      {
+        "src": "/photos/sunrise.webp",
+        "alt": "Sunrise in Israel",
+        "credit": "Israel · April 19, 2023"
+      },
+      {
+        "src": "/photos/petra.webp",
+        "alt": "A cross of light in Petra",
+        "credit": "Jordan · April 27, 2023"
+      }
+    ]
+  },
+  "settings": {
+    "navigation": [
+      {
+        "label": "Home",
+        "path": "/",
+        "items": []
+      },
+      {
+        "label": "About",
+        "path": "/about",
+        "items": [
+          {
+            "label": "Our History",
+            "path": "/about"
+          },
+          {
+            "label": "Our Mission",
+            "path": "/mission"
+          },
+          {
+            "label": "Headquarters",
+            "path": "/headquarters"
+          }
+        ]
+      },
+      {
+        "label": "Teachings",
+        "path": "/teachings",
+        "items": [
+          {
+            "label": "Teaching Library",
+            "path": "/teachings"
+          },
+          {
+            "label": "Reflection Questions",
+            "path": "/reflections"
+          }
+        ]
+      },
+      {
+        "label": "Outreach",
+        "path": "/outreach",
+        "items": []
+      },
+      {
+        "label": "Events",
+        "path": "/events",
+        "items": []
+      },
+      {
+        "label": "Testimonials",
+        "path": "/testimonials",
+        "items": []
+      },
+      {
+        "label": "Contact",
+        "path": "/contact",
+        "items": []
+      }
+    ],
+    "action": {
+      "label": "Get Involved",
+      "path": "/get-involved"
+    },
+    "footer": "Enriching pastors of small and struggling churches and equipping generations to honor Christ Jesus.",
+    "contact": {
+      "church": "Christ Enrichment Church",
+      "address": "15508 Portland Ave. SW, Lakewood, WA 98498",
+      "email": "",
+      "phone": "",
+      "socials": []
+    },
+    "previewImage": {
+      "src": "/photos/bible.webp",
+      "alt": "An open Bible beneath the trees",
+      "credit": "AI illustration"
+    },
+    "involved": [
+      {
+        "title": "Pray for pastors",
+        "description": "Remember the pastors of small and struggling churches in your prayers. Choose an outreach region to pray for with your church.",
+        "button": {
+          "label": "Explore outreach locations",
+          "path": "/outreach"
+        }
+      },
+      {
+        "title": "Study together",
+        "description": "Read a teaching with your small group, or use the printable reflection questions to begin a conversation.",
+        "button": {
+          "label": "Read the questions",
+          "path": "/reflections"
+        }
+      },
+      {
+        "title": "Connect with the ministry",
+        "description": "Write to PIETAS about a seminar, your congregation’s needs or how you would like to serve.",
+        "button": {
+          "label": "Contact PIETAS",
+          "path": "/contact"
+        }
+      }
+    ],
+    "privacy": [
+      {
+        "title": "Visiting this site",
+        "description": "You can read the teachings without an account. Searches and filters run in your browser. The website does not set advertising cookies. The hosting provider may process technical information such as IP addresses and request times to operate and secure the site."
+      },
+      {
+        "title": "Inquiries",
+        "description": "When online inquiries are enabled, the form sends your name, email and message to the ministry through Resend for follow-up. The site temporarily processes network addresses to limit spam. It does not maintain a separate inquiry database. Please avoid including sensitive personal information."
+      },
+      {
+        "title": "External services",
+        "description": "Links to maps, videos and other websites open services with their own privacy policies. Contact the ministry about your information or to request a correction or deletion.",
+        "button": {
+          "label": "Contact PIETAS",
+          "path": "/contact"
+        }
+      }
+    ],
+    "pageInfo": [
+      {
+        "path": "/about",
+        "title": "Our History",
+        "description": "From a Saturday prayer walk to a ministry for pastors of small and struggling churches."
+      },
+      {
+        "path": "/mission",
+        "title": "Our Mission",
+        "description": ""
+      },
+      {
+        "path": "/headquarters",
+        "title": "Headquarters",
+        "description": ""
+      },
+      {
+        "path": "/teachings",
+        "title": "Teaching Library",
+        "description": "Explore the biblical foundations, ministry curriculum and reflection materials of PIETAS."
+      },
+      {
+        "path": "/reflections",
+        "title": "Basic Questions for Reflection",
+        "description": "Set aside a few quiet minutes with these questions. Read them on your own or share them with a group."
+      },
+      {
+        "path": "/outreach",
+        "title": "International Outreach",
+        "description": "Explore the countries and regions identified on the PIETAS foreign outreach map."
+      },
+      {
+        "path": "/events",
+        "title": "Events & Seminars",
+        "description": "Find seminar materials, explore past gatherings and check for new events."
+      },
+      {
+        "path": "/testimonials",
+        "title": "Testimonials",
+        "description": "Read reflections from pastors and church workers who have taken part in PIETAS seminars."
+      },
+      {
+        "path": "/contact",
+        "title": "Contact Us",
+        "description": "Get in touch about a teaching, a seminar or a way to serve with PIETAS."
+      },
+      {
+        "path": "/get-involved",
+        "title": "Get Involved",
+        "description": "Support pastors and the next generation through prayer, study and fellowship."
+      },
+      {
+        "path": "/privacy",
+        "title": "Privacy Policy",
+        "description": "How this website handles visitor information and inquiries."
+      }
+    ]
+  },
+  "reflections": {
+    "questions": [
+      "Is this all there is to life?",
+      "Is there more to life than what I currently have?",
+      "If there is, where do I go from here?",
+      "How do I get there?",
+      "Why should I get there?",
+      "When do I start?",
+      "What must I know and do to begin the journey?"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.next
+node_modules
+package-lock.json
+screens
+public
+next-env.d.ts
+.vercel
