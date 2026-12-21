@@ -1,10 +1,18 @@
 # PIETAS Teachings
 
-A standalone ministry site built with Next.js App Router, React, TypeScript, Tailwind CSS, Lucide, Framer Motion and an embedded Sanity Studio. The public frontend has no WordPress dependency. It can run entirely from the audited local snapshot until an authorized Sanity project is connected.
+[View the website](https://pietas-teachings.vercel.app) · [Open the illustrated staff guide](docs/PIETAS-Staff-Guide.pdf) · [Browse website screenshots](docs/website/)
 
-[Public deployment](https://pietas-teachings.vercel.app) · [Studio](https://pietas-teachings.vercel.app/studio)
+## For the ministry team
+
+Start with the [staff guide](ADMIN-GUIDE.md). It shows how to change photos, edit teachings, publish events and manage contact details. The [review checklist](AUDIT.md#administrator-review-before-launch) lists the information and permissions that still need confirmation.
+
+At handover, the Vercel site displays a copy of the reviewed content. [Studio](https://pietas-teachings.vercel.app/studio) needs a Sanity project and staff invitations before live editing can begin. Online inquiries remain disabled until the ministry's email provider is configured. The existing WordPress site and its domain are unchanged.
+
+For technical setup and ownership transfer, follow the [developer guide](DEVELOPER-GUIDE.md). Keep credentials in the ministry's secure accounts and out of GitHub.
 
 ## Start locally
+
+A standalone ministry site built with Next.js App Router, React, TypeScript, Tailwind CSS, Lucide, Framer Motion and an embedded Sanity Studio. The public frontend has no WordPress dependency. It can run entirely from the audited local snapshot until an authorized Sanity project is connected.
 
 Use Node.js 24 LTS and npm. From the project root, install the lockfile and create a local configuration on first setup.
 
