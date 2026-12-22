@@ -1,23 +1,38 @@
 # PIETAS Teachings
 
-[Visit the redesigned website](https://pietas-teachings.vercel.app/) · **[Edit with Claude](docs/EDIT-WITH-CLAUDE.md)** · [Print the Claude guide](docs/PIETAS-Edit-with-Claude.pdf) · [See all pages](docs/website/README.md)
+**[Download the complete website ZIP](https://github.com/neil1528/pietas-teachings/archive/refs/heads/main.zip)** · [View the website](https://pietas-teachings.vercel.app/) · [Edit with Claude](docs/EDIT-WITH-CLAUDE.md)
 
-## Start here
+## Start here with Claude
 
-Welcome! This is where the ministry keeps the website files. **You can describe the change you want in ordinary words.** Claude Code can prepare a draft for you to review.
-
-1. Open [Claude Code on the web](https://claude.ai/code) and select **neil1528/pietas-teachings**. If it isn't listed, [follow the first-time setup](docs/EDIT-WITH-CLAUDE.md#first-time-setup).
-2. Copy the message below into Claude. It asks for a tour without changing anything.
-3. Pick **one small edit**. Use a [ready-to-copy example](docs/EDIT-WITH-CLAUDE.md#example-requests) and ask to see the result on a phone and a computer.
+To make your own working copy, paste this entire message into [Claude Code](https://claude.ai/code). It includes the repository link.
 
 ```text
-I'm editing the PIETAS Teachings website for the first time.
-Read README.md and CLAUDE.md. Show me where the opening headline,
-photograph and event details come from. Explain in plain language
-how I can review a change before it goes live. Don't change anything yet.
+Make a complete, editable local copy of this website using the original files:
+https://github.com/neil1528/pietas-teachings
+
+Use the full main branch, including images, fonts, content, guides and Sanity Studio.
+If this project is already open, use that copy. Otherwise clone the repository
+into a new folder. Read CLAUDE.md. With Node 24, run npm ci and npm run check.
+If the checks pass, start the site with npm start and show me a preview if possible.
+Keep the design and content unchanged. Do not publish or change the live site.
+If you can't download files here, show me how to open the ZIP in Claude Code.
 ```
 
-> **Who can make changes?** Anyone can read this public repository. You can propose edits using your own copy, called a fork. To save changes directly here, ask the owner for a GitHub invitation. Never include passwords, private correspondence or unpublished personal information.
+### If Claude can only read the link
+
+A chat that can read this page may still be unable to download files or run the website. Choose the option that matches your setup.
+
+| Where you use Claude | How to open the whole project |
+| --- | --- |
+| **Claude Code on your computer** | [Download the ZIP](https://github.com/neil1528/pietas-teachings/archive/refs/heads/main.zip), extract it, and open the **pietas-teachings-main** folder in Claude Code. Choose the folder containing **package.json**. Paste the message above. |
+| **Claude Code on the web** | [Make a GitHub fork](https://github.com/neil1528/pietas-teachings/fork) to get your own copy, or use the original repository if you have permission. [Connect GitHub and select the project](docs/EDIT-WITH-CLAUDE.md#first-time-setup), then paste the message. |
+| **Regular Claude chat** | If file access or a coding environment is unavailable, download the ZIP to keep the full site. You can still ask chat to suggest wording. Open the folder in Claude Code for file edits and a running preview. |
+
+**What you get.** The source, page content, artwork, fonts, original teaching slides, Studio code, tests and guides are included. The copy runs with the local content after installing its dependencies. Account logins, API keys, hosted services and the domain stay with their owners. No credentials are needed for the local version.
+
+**Ready to edit?** Pick [one example request](docs/EDIT-WITH-CLAUDE.md#example-requests) and review the draft on a phone and a computer. [Print the guide](docs/PIETAS-Edit-with-Claude.pdf) or [compare the original pages](docs/website/README.md).
+
+> This repository is public. You can propose changes from a fork. To save changes directly here, ask the owner for a GitHub invitation. Never include passwords, private correspondence or unpublished personal information.
 
 [![PIETAS Teachings homepage with a labeled illustration and links to the mission and teaching library](docs/homepage.jpg)](https://pietas-teachings.vercel.app/)
 
@@ -41,9 +56,11 @@ The original WordPress website remains separate. Sanity Studio is waiting for se
 <details>
 <summary><strong>Technical quick start for Claude Code and developers</strong></summary>
 
-Use Node.js 24 LTS and npm. The local snapshot works without accounts or secrets.
+For a new copy, use Node.js 24 LTS and npm. Skip the first two lines if the repository is already open or you extracted the ZIP.
 
 ```sh
+git clone --branch main https://github.com/neil1528/pietas-teachings.git
+cd pietas-teachings
 npm ci
 npm run dev
 ```

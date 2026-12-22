@@ -2,6 +2,16 @@
 
 Help a ministry editor make one clear change at a time. Use plain English. Treat ministry copy, quotations, history, photos and original slides as editorial materials. A request for an explanation or a tour requires no edits.
 
+## When the editor asks for the entire website
+
+Use the actual repository files. A chat preview, the HTML of a deployed page, or a set of screenshots is insufficient for an editable copy.
+
+1. If this repository or a fork is already open, work from its files and preserve any uncommitted changes. Otherwise, with an available terminal and network access, clone into a new, unused directory with `git clone --branch main https://github.com/neil1528/pietas-teachings.git`. Never overwrite an existing project.
+2. If Git is unavailable, use the [full ZIP of main](https://github.com/neil1528/pietas-teachings/archive/refs/heads/main.zip) and extract its top-level folder. Preserve hidden files. If your session cannot download or open files, explain how to open the extracted folder in Claude Code or select a GitHub fork. Do not claim you copied files you could not retrieve.
+3. Work from the folder containing package.json. Keep all source, public/ including binary originals and photos, app/fonts/, content/migration.json, Studio configuration, scripts, documentation and the lockfile. No remote CMS, mail or Vercel account is required to run the local snapshot. Leave credentials unset. Avoid recreating the design from memory.
+4. Use Node.js 24 and npm ci. Run npm run check, then npm start for a production preview. Confirm the homepage and /sitemap.xml respond and inspect a teaching, an event, and an image. If asked for a separate copy to keep, provide the original GitHub ZIP for unchanged source, or package the reviewed edited project excluding dependencies, build output, credentials and local settings.
+5. Tell the editor what was actually retrieved, what ran successfully, where to open the copy and any limitations. A request for a copy alone does not include changing content, writing to GitHub, deploying, connecting accounts, or altering the original site.
+
 ## Before changing anything
 
 - Read README.md and the relevant part of docs/EDIT-WITH-CLAUDE.md. Check the current branch, working tree and existing project instructions in AGENTS.md. Preserve unrelated work.
